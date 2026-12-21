@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora Greenn 2026: lucro líquido por venda, com saque e antecipação (4,99% + R$ 1,00)</title>
+<meta name="description" content="Veja quanto sobra de cada venda na Greenn: taxa (4,99% + R$ 1,00, com faixas para produtos mais caros), venda por afiliado, imposto, saque e antecipação, com o lucro líquido por venda calculado para você.">
+<link rel="canonical" href="https://gabrielcardosodesa.github.io/calculadora-greenn-brasil/">
+<style>body{font-family:system-ui,sans-serif;max-width:600px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}label{display:block;margin:.8rem 0 .2rem}input,select{width:100%;padding:.5rem;font-size:1rem;box-sizing:border-box}#r{margin-top:1.2rem;padding:1rem;background:#f4f4f4;border-radius:8px}.g{font-size:1.5rem;font-weight:700}small{color:#555}footer{margin-top:2rem;font-size:.85rem;color:#555}</style></head><body>
+<h1>Calculadora de taxas e lucro da Greenn</h1>
+<p>Mais que a taxa: veja o lucro líquido de cada venda na Greenn, já descontando saque e antecipação. Informe o preço do produto e seus custos para ver quanto sobra por venda aprovada.</p>
+<label>Tipo de venda<select id="plano"><option value="padrao">Venda direta (taxa pela faixa do preço)</option><option value="afiliado">Venda por afiliado (8,99% + R$ 1,00)</option></select></label>
+<label>Recebimento do cartão<select id="antecipa"><option value="0">Sem antecipação (D+30)</option><option value="1">Com antecipação (2,99% sobre a venda)</option></select></label>
+<label>Preço de venda (R$)<input id="preco" type="number" step="0.01" value="97"></label>
+<label>Custo por venda, como ads ou ferramentas (R$)<input id="custo" type="number" step="0.01" value="0"></label>
+<label>Comissão de afiliado (% do preço)<input id="afiliado" type="number" step="0.1" value="0"></label>
+<label>Imposto (% do preço)<input id="imposto" type="number" step="0.1" value="0"></label>
+<label>Vendas por saque (saque de R$ 4,99; 0 para não considerar)<input id="saque" type="number" step="1" value="0"></label>
+<div id="r"></div>
+<h2>Como a Greenn cobra</h2>
+<p>Sem mensalidade, adesão ou taxa em venda recusada. Por venda aprovada, em cartão, Pix, boleto e PayPal, a taxa é 4,99% mais R$ 1,00 para produtos de menor valor, 3,99% mais R$ 1,00 a partir de R$ 4 mil e 3,49% mais R$ 1,00 acima de R$ 15 mil, conforme o preço do produto. Vendas por afiliado pagam 8,99% mais R$ 1,00. A antecipação do cartão (opcional) custa 2,99% e o saque custa R$ 4,99. A calculadora aplica a faixa automaticamente pelo preço informado.</p>
+<p><small>Não entram no cálculo: vendas internacionais (6,99% + US$ 0,50), juros de parcelamento e prazos de liberação (Pix no mesmo dia, boleto e PayPal D+2, cartão D+30). A página da Greenn não detalha qual taxa vale entre R$ 10 mil e R$ 15 mil e cita taxa negociada acima de R$ 10 mil por mês; nesses casos confirme com a Greenn. A Greenn pode mudar os valores. Afiliado e imposto são estimativas sobre o preço.</small></p>
+<footer>Ferramenta independente, sem ligação com a Greenn. Taxas lidas na página oficial de taxas da Greenn (greenn.com.br/taxas), conferidas em 21/12/2026; confira lá antes de precificar.</footer>
+<script src="app.js"></script></body></html>
